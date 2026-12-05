@@ -1,14 +1,10 @@
 # OctoAcme Project Management Docs
 
-## Project Management Process Summary
+## Project Management Process Overview
 
-OctoAcme manages cross-functional work through a consistent lifecycle: initiation, planning, execution, release, and retrospective closeout. Projects begin by validating the business need, measurable outcomes, stakeholders, resources, and timeline in a project one-pager. Planning turns approved work into a prioritized backlog with estimates, acceptance criteria, milestones, dependencies, risks, and a Definition of Done.
+OctoAcme manages cross-functional work through five lifecycle stages: initiation, planning, execution, release, and close/retrospective. Teams validate the business need and success measures, align stakeholders, and establish an initial plan; turn approved work into a prioritized backlog with acceptance criteria, estimates, milestones, and risk/dependency tracking; deliver iteratively using the project board, regular team and stakeholder communication, testing, reviews, and blocker escalation; release with CI/security checks, release notes, smoke tests, deployment verification, and rollback readiness; then capture learnings and track a small set of continuous-improvement actions.
 
-Delivery uses iterative increments and a project board to make work visible. The team follows regular standups, planning, demos, and weekly delivery or stakeholder updates, while named owners track risks and blockers. Pull requests are small, tested in CI, reviewed, and linked to acceptance criteria. Execution also includes unit and integration testing, security scans, smoke testing for critical flows, and manual QA when needed.
-
-Before release, teams verify that acceptance criteria and CI checks are complete, prepare release notes and rollback plans, deploy through staging when applicable, and confirm production health. After release or a major milestone, retrospectives capture successes and improvement areas, with a small number of prioritized actions assigned owners and due dates.
-
-Project Managers coordinate delivery, schedules, risks, and communications; Product Managers define outcomes and prioritize work; developers implement and test features; QA validates quality and acceptance; and stakeholders contribute decisions and approvals.
+Project Managers coordinate delivery, risks, schedules, and communications; Product Managers own outcomes and prioritization; developers, QA, and stakeholders contribute to implementation, validation, and decisions.
 
 ## Process Documents
 
